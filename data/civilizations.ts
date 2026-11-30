@@ -43,7 +43,7 @@ export type Civilization = {
   note?: LocalizedText;
 };
 
-// Phase 1 프로토타입 데이터 — 종료된 역사 문명들 + 진행 중(ongoing) 문명 2개(한국, 글로벌 산업·기술 문명).
+// Phase 1 프로토타입 데이터 — 종료된 역사 문명들 + 현재진행형(ongoing) 문명들.
 // 연대는 대중적으로 통용되는 근사치이며, 학술적으로는 이견이 있을 수 있음.
 export const civilizations: Civilization[] = [
   {
@@ -572,12 +572,12 @@ export const civilizations: Civilization[] = [
     peakEnd: "present",
     ongoing: true,
     summary: {
-      ko: "특정 국가나 지역이 아니라 지구 전체가 하나의 산업·기술 시스템으로 묶인 시기. 다른 역사 문명들과 달리 지금까지 쇠퇴기가 관측된 적이 없다 — 다음이 어떻게 될지는 아직 아무도 모른다.",
-      en: "Not tied to any single nation or region — the era in which the entire planet became bound into one industrial-technological system. Unlike the other historical civilizations, it has never yet shown a decline. What comes next is not written.",
+      ko: "특정 국가나 지역이 아니라 지구 전체가 하나의 산업·기술 시스템으로 묶인 시기. 지금까지 쇠퇴기가 관측된 적이 없다 — 다음이 어떻게 될지는 아직 아무도 모른다.",
+      en: "Not tied to any single nation or region — the era in which the entire planet became bound into one industrial-technological system. It has never yet shown a decline. What comes next is not written.",
     },
     note: {
-      ko: "이 문명 구분은 학계에서 합의된 것이 아닌 하나의 해석입니다. 나머지 문명들과 달리 현재 진행 중이며, 쇠퇴 여부를 판단하기엔 이릅니다.",
-      en: "This civilization category is one interpretation, not an academic consensus. Unlike the others, it is still ongoing, and it is too early to assess any decline.",
+      ko: "이 문명 구분은 학계에서 합의된 것이 아닌 하나의 해석입니다. 현재도 진행 중이며, 쇠퇴 여부를 판단하기엔 이릅니다.",
+      en: "This civilization category is one interpretation, not an academic consensus. It is still ongoing, and it is too early to assess any decline.",
     },
     keyEvents: [
       { year: 1760, label: { ko: "산업혁명 시작", en: "Industrial Revolution begins" } },
