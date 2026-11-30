@@ -316,8 +316,8 @@ export const artHistory: Civilization[] = [
     peakEnd: 2026,
     ongoing: true,
     summary: {
-      ko: "텍스트 한 줄로 이미지를 생성하는 도구가 대중화된 시기. 앞의 17개 사조와 달리 '누가 작가인가'라는 질문 자체가 아직 합의되지 않은 채 진행 중이다 — 다음이 어떻게 될지는 아직 아무도 모른다.",
-      en: "The era in which text-to-image tools went mainstream. Unlike the seventeen movements before it, even the question of who counts as the artist remains unsettled — what comes next is not written.",
+      ko: "텍스트 한 줄로 이미지를 생성하는 도구가 대중화된 시기. 다른 사조들과 달리 '누가 작가인가'라는 질문 자체가 아직 합의되지 않은 채 진행 중이다 — 다음이 어떻게 될지는 아직 아무도 모른다.",
+      en: "The era in which text-to-image tools went mainstream. Unlike earlier movements, even the question of who counts as the artist remains unsettled — what comes next is not written.",
     },
     keyEvents: [
       { year: 2022, label: { ko: "미드저니·스테이블 디퓨전·DALL-E 2 공개", en: "Midjourney, Stable Diffusion, and DALL-E 2 launch" } },
